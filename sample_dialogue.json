@@ -1,0 +1,64 @@
+{
+  "schema": "dialogue-studio/1",
+  "name": "Gate Guard",
+  "start": "greet",
+  "flags": {},
+  "nodes": [
+    {
+      "id": "greet",
+      "type": "say",
+      "speaker": "Bram",
+      "portrait": "neutral",
+      "text": "Halt! State your business at the Moon Gate.",
+      "next": "ask"
+    },
+    {
+      "id": "ask",
+      "type": "choice",
+      "speaker": "Bram",
+      "text": "What do you say?",
+      "choices": [
+        {
+          "text": "Who are you?",
+          "next": "who"
+        },
+        {
+          "text": "Let me through.",
+          "next": "pass"
+        },
+        {
+          "text": "Never mind.",
+          "next": "bye"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "type": "say",
+      "speaker": "Bram",
+      "portrait": "happy",
+      "text": "I am Bram, keeper of the Moon Gate.",
+      "next": "ask"
+    },
+    {
+      "id": "pass",
+      "type": "say",
+      "speaker": "Bram",
+      "portrait": "smug",
+      "text": "Hmm. Fine. Keep your hands where I can see them.",
+      "next": "bye"
+    },
+    {
+      "id": "bye",
+      "type": "say",
+      "speaker": "Bram",
+      "portrait": "neutral",
+      "text": "Safe travels.",
+      "next": "fin"
+    },
+    {
+      "id": "fin",
+      "type": "end"
+    }
+  ]
+}
