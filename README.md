@@ -11,6 +11,12 @@ A minimal, zero-dependency starter for branching NPC dialogue in **Godot 4**: a 
   <a href="https://hocheung5.gumroad.com/l/godot4-dialogue-cutscene-studio/LAUNCH" target="_blank" rel="noopener">Pro Pack: Offline Editor + 5 Templates + Runtimes ($4.99 w/ Code LAUNCH, Reg. $6.99)</a>
 </p>
 
+<p align="center">
+  <a href="https://p054007089.itch.io/godot4-dialogue-cutscene-studio" target="_blank" rel="noopener">
+    <img src="https://img.itch.zone/aW1nLzM1MDA3MzkxLmdpZg==/original/WMgilN.gif" alt="Godot 4 Dialogue & Branching Cutscene Studio preview" width="630" />
+  </a>
+</p>
+
 ## What Is Included (MIT)
 
 | File | Purpose |
