@@ -8,7 +8,7 @@ A minimal, zero-dependency starter for branching NPC dialogue in **Godot 4**: a 
 <p align="center">
   <strong><a href="https://p054007089.itch.io/godot4-dialogue-cutscene-studio" target="_blank" rel="noopener">▶ Try the Free Visual Node Studio on itch.io (Zero Signup)</a></strong>
   &nbsp;&middot;&nbsp;
-  <a href="https://p054007089.itch.io/godot4-dialogue-cutscene-studio" target="_blank" rel="noopener">Pro Pack: Offline Editor + 5 Templates + Runtimes ($4.99 on itch.io)</a>
+  <a href="https://p054007089.itch.io/godot4-dialogue-cutscene-studio" target="_blank" rel="noopener">Pro Pack: Offline Editor + 5 Templates + Runtimes ($1.99 on itch.io)</a>
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@ python3 dialogue_lint.py sample_dialogue.json
 
 ## Lite (MIT) vs. Optional Pro Studio
 
-| Capability | Lite (this repo) | [Pro Studio ($4.99 on itch.io)](https://p054007089.itch.io/godot4-dialogue-cutscene-studio) |
+| Capability | Lite (this repo) | [Pro Studio ($1.99 on itch.io)](https://p054007089.itch.io/godot4-dialogue-cutscene-studio) |
 | :--- | :---: | :---: |
 | Dialogue JSON schema + `dialogue_lint.py` + `dialogue_reader.gd` | Included | Included |
 | Offline Pro visual node editor (unlimited scenes, save/load JSON) | Browser 1-scene demo | **Included** |
